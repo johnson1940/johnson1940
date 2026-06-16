@@ -50,7 +50,7 @@ I am a Software Engineer specialized in Flutter application development with ~3 
 
 
 <p align="center">
-  <a href="johnsonraja1110@gmail.com">
+  <a href="mailto:johnsonraja1110@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/johnson-raja-b22798217/">
