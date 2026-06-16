@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=02569B&center=true&vCenter=true&width=500&lines=Hi+there,+I'm+Johnson+%F0%9F%91%8B;Senior+Flutter+Engineer;Mobile+Architecture+Enthusiast;Fintech+%26+UI+Specialist" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=02569B&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+Johnson+%F0%9F%91%8B;Flutter+Software+Engineer;Delivered+8%2B+Production+Apps;Fintech+%26+Product+Specialist" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -17,34 +17,20 @@
 
 ## 👨‍💻 About Me
 
-With 3 years of professional experience scaling mobile architectures, I specialize in building complex, data-heavy applications with fluid UI/UX. I thrive at the intersection of performance optimization and system design.
+I am a Software Engineer specialized in Flutter application development with ~3 years of professional experience. I have a strong product focus and have successfully delivered **8+ production applications**.
 
-*   🔭 **Currently:** Executing a 60-day engineering mastery plan, deep-diving into advanced Dart architecture and complex algorithm design (from 3Sum to Binary Search optimizations).
-*   🌱 **Exploring:** Expanding my backend and infrastructure knowledge by exploring Data Engineering, AI, and Cloud/DevOps.
-*   💡 **Focus Areas:** Complex state management (GetX), deep links/App Link integrations, secure Fintech flows (KYC, BIN verification), and rendering high-fidelity, CRED-style UIs.
+* 💼 **Currently:** Building large-scale Fintech applications, owning complex Bill Payment and Digital Gold modules.
+* 🔭 **Continuous Growth:** Actively deep-diving into advanced Dart architecture and algorithm optimization to continually elevate my engineering skills.
+* 🌱 **Exploring:** Expanding my knowledge in **Backend Development** and **Artificial Intelligence**.
 
 ---
 
-## 🚀 Technical Highlights & Projects
+## 📊 Domain Experience
 
-<details>
-  <summary><b>💳 Fintech & Payment Systems</b></summary>
-  <br/>
-  <ul>
-    <li>Engineered sophisticated credit card UIs and secure Bank Identification Number (BIN) verification logic.</li>
-    <li>Architected seamless KYC onboarding flows and implemented comprehensive Google Analytics tracking.</li>
-    <li>Conducted end-to-end flow analysis and data mapping to integrate distinct payment platforms seamlessly.</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>⚙️ Scale & Performance Optimization</b></summary>
-  <br/>
-  <ul>
-    <li>Spearheaded project-wide upgrades to Flutter 3.35, implementing support for modern 16KB page sizes.</li>
-    <li>Resolved critical production issues, including cross-platform deep link routing failures and iOS-specific receipt sharing bugs.</li>
-  </ul>
-</details>
+* Fintech
+* Business analytics tools for Amazon and Walmart sellers
+* E-commerce
+* Grocery and Food
 
 ---
 
@@ -56,34 +42,21 @@ With 3 years of professional experience scaling mobile architectures, I speciali
 ![Swift](https://img.shields.io/badge/swift-F54A2A?style=flat-square&logo=swift&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=white)
 
-### Architecture & Tools
-![GetX](https://img.shields.io/badge/GetX-%23FF4081.svg?style=flat-square&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/Google%20Analytics-E37400?style=flat-square&logo=google%20analytics&logoColor=white)
-
 ---
 
-## 📈 GitHub Stats
+## 🤝 Open to Collaboration
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" width="48%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" width="60%" />
-</div>
-
----
+> **Want to build an application? Feel free to contact me!**
 
 ## 📫 Let's Connect
 
+
 <p align="center">
-  <a href="mailto:your.email@example.com">
+  <a href="johnsonraja1110@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://www.linkedin.com/in/johnson-raja-b22798217/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
+
